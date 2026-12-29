@@ -1,0 +1,19 @@
+{
+  "name": "webai-guide",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A grounded, tool-using guide for a web app: the model asks the app for facts, answers only from them, and moves the page to show them.",
+  "exports": {
+    ".": "./src/index.js",
+    "./browser": "./src/page.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "UNLICENSED",
+  "homepage": "https://visualastro.in",
+  "engines": {
+    "node": ">=18"
+  }
+}
